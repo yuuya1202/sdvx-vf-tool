@@ -73989,5 +73989,104 @@
   },
   "version": 7,
   "reading": "ぎみぎみえんたーていめんと"
+ },
+ {
+  "bpm": 212,
+  "music": "All the Deities",
+  "artist": "CHUBAY",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18.6
+   }
+  },
+  "version": 7,
+  "reading": "おーるざでぃあてぃーず"
+ },
+ {
+  "bpm": 236,
+  "music": "Forgotten faith",
+  "artist": "しーけー",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18.4
+   }
+  },
+  "version": 7,
+  "reading": "ふぉーがっとんふぇいす"
+ },
+ {
+  "bpm": 195,
+  "music": "Rebellion from the Dark Side",
+  "artist": "Laur",
+  "eras": {
+   "old": {
+    "lv_nov": 7,
+    "lv_adv": 14,
+    "lv_exh": 17,
+    "lv_mxm": 19
+   },
+   "old2": {
+    "lv_nov": 7,
+    "lv_adv": 14,
+    "lv_exh": 17,
+    "lv_mxm": 19
+   },
+   "old3": {
+    "lv_nov": 7,
+    "lv_adv": 14,
+    "lv_exh": 17,
+    "lv_mxm": 19
+   },
+   "current": {
+    "lv_nov": 7,
+    "lv_adv": 14,
+    "lv_exh": 17,
+    "lv_mxm": 19.2
+   }
+  },
+  "version": 7,
+  "reading": "りべりおんふろむざだーくさいど"
  }
 ]
