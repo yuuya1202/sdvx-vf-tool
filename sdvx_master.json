@@ -74088,5 +74088,38 @@
   },
   "version": 7,
   "reading": "りべりおんふろむざだーくさいど"
+ },
+ {
+  "bpm": 130,
+  "music": "ダイダイダイダイダイキライ",
+  "artist": "雨良 Amala",
+  "eras": {
+   "old": {
+    "lv_nov": 3,
+    "lv_adv": 9,
+    "lv_exh": 13,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 3,
+    "lv_adv": 9,
+    "lv_exh": 13,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 3,
+    "lv_adv": 9,
+    "lv_exh": 13,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 3,
+    "lv_adv": 9,
+    "lv_exh": 13,
+    "lv_mxm": 18
+   }
+  },
+  "version": 7,
+  "reading": "だいだいだいだいだいきらい"
  }
 ]
