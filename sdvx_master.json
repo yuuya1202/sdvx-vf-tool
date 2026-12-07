@@ -74385,5 +74385,38 @@
   },
   "version": 7,
   "reading": "そうぞうきーえでん"
+ },
+ {
+  "bpm": 220,
+  "music": "同じ夢を見ている",
+  "artist": "U-ske feat.unknown",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18.4
+   }
+  },
+  "version": 7,
+  "reading": "おなじゆめをみている"
  }
 ]
