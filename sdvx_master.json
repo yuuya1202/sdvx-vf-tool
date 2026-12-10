@@ -74418,5 +74418,137 @@
   },
   "version": 7,
   "reading": "おなじゆめをみている"
+ },
+ {
+  "bpm": 154,
+  "music": "AltimaRe:",
+  "artist": "Reku Mochizuki",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 12,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 12,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 12,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 12,
+    "lv_exh": 16,
+    "lv_mxm": 18.1
+   }
+  },
+  "version": 7,
+  "reading": "あるてぃまーれ"
+ },
+ {
+  "bpm": 150,
+  "music": "BIG! BANG!! BOOM!!!",
+  "artist": "北海道双星楽団",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18.4
+   }
+  },
+  "version": 7,
+  "reading": "びっぐばんぶーむ"
+ },
+ {
+  "bpm": 180,
+  "music": "ココロノート",
+  "artist": "Jun Kuroda feat.ことの",
+  "eras": {
+   "old": {
+    "lv_nov": 5,
+    "lv_adv": 12,
+    "lv_exh": 15,
+    "lv_mxm": 17
+   },
+   "old2": {
+    "lv_nov": 5,
+    "lv_adv": 12,
+    "lv_exh": 15,
+    "lv_mxm": 17
+   },
+   "old3": {
+    "lv_nov": 5,
+    "lv_adv": 12,
+    "lv_exh": 15,
+    "lv_mxm": 17
+   },
+   "current": {
+    "lv_nov": 5,
+    "lv_adv": 12,
+    "lv_exh": 15,
+    "lv_mxm": 17
+   }
+  },
+  "version": 7,
+  "reading": "こころのーと"
+ },
+ {
+  "bpm": 197,
+  "music": "真夜中探検隊",
+  "artist": "テヅカ",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18.1
+   }
+  },
+  "version": 7,
+  "reading": "まよなかたんけんたい"
  }
 ]
