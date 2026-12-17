@@ -12368,22 +12368,26 @@
    "old": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 17.0
+    "lv_exh": 17.0,
+    "lv_NBL": 19
    },
    "old2": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 17.0
+    "lv_exh": 17.0,
+    "lv_NBL": 19
    },
    "old3": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 17.0
+    "lv_exh": 17.0,
+    "lv_NBL": 19
    },
    "current": {
     "lv_nov": 5,
     "lv_adv": 11,
-    "lv_exh": 17.5
+    "lv_exh": 17.5,
+    "lv_NBL": 19.3
    }
   },
   "version": 2,
@@ -21662,22 +21666,26 @@
    "old": {
     "lv_nov": 4.0,
     "lv_adv": 8.0,
-    "lv_exh": 13.0
+    "lv_exh": 13.0,
+    "lv_NBL": 17
    },
    "old2": {
     "lv_nov": 4.0,
     "lv_adv": 8.0,
-    "lv_exh": 13.0
+    "lv_exh": 13.0,
+    "lv_NBL": 17
    },
    "old3": {
     "lv_nov": 4.0,
     "lv_adv": 8.0,
-    "lv_exh": 13.0
+    "lv_exh": 13.0,
+    "lv_NBL": 17
    },
    "current": {
     "lv_nov": 4,
     "lv_adv": 8,
-    "lv_exh": 13
+    "lv_exh": 13,
+    "lv_NBL": 17.5
    }
   },
   "version": 3,
@@ -24331,22 +24339,26 @@
    "old": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 17.0
+    "lv_exh": 17.0,
+    "lv_NBL": 18
    },
    "old2": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 17.0
+    "lv_exh": 17.0,
+    "lv_NBL": 18
    },
    "old3": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 17.0
+    "lv_exh": 17.0,
+    "lv_NBL": 18
    },
    "current": {
     "lv_nov": 5,
     "lv_adv": 11,
-    "lv_exh": 17
+    "lv_exh": 17,
+    "lv_NBL": 18.3
    }
   },
   "version": 3,
@@ -74550,5 +74562,38 @@
   },
   "version": 7,
   "reading": "まよなかたんけんたい"
+ },
+ {
+  "bpm": 195,
+  "music": "wherever you are",
+  "artist": "GrivR.",
+  "eras": {
+   "old": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old2": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "old3": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18
+   },
+   "current": {
+    "lv_nov": 6,
+    "lv_adv": 13,
+    "lv_exh": 16,
+    "lv_mxm": 18.4
+   }
+  },
+  "version": 7,
+  "reading": "うぇあえゔぁーゆーあー"
  }
 ]
