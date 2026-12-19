@@ -67566,17 +67566,20 @@
    "old": {
     "lv_nov": 5.0,
     "lv_adv": 12.0,
-    "lv_exh": 15.0
+    "lv_exh": 15.0,
+    "lv_VVD": 17.0
    },
    "old2": {
     "lv_nov": 5.0,
     "lv_adv": 12.0,
-    "lv_exh": 15.0
+    "lv_exh": 15.0,
+    "lv_VVD": 17.0
    },
    "old3": {
     "lv_nov": 5.0,
     "lv_adv": 12.0,
-    "lv_exh": 15.0
+    "lv_exh": 15.0,
+    "lv_VVD": 17.0
    },
    "current": {
     "lv_nov": 5,
@@ -67596,17 +67599,20 @@
    "old": {
     "lv_nov": 4.0,
     "lv_adv": 11.0,
-    "lv_exh": 14.0
+    "lv_exh": 14.0,
+    "lv_VVD": 17.0
    },
    "old2": {
     "lv_nov": 4.0,
     "lv_adv": 11.0,
-    "lv_exh": 14.0
+    "lv_exh": 14.0,
+    "lv_VVD": 17.0
    },
    "old3": {
     "lv_nov": 4.0,
     "lv_adv": 11.0,
-    "lv_exh": 14.0
+    "lv_exh": 14.0,
+    "lv_VVD": 17.0
    },
    "current": {
     "lv_nov": 4,
@@ -67626,17 +67632,20 @@
    "old": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old2": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old3": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "current": {
     "lv_nov": 6,
@@ -67656,17 +67665,20 @@
    "old": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old2": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old3": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "current": {
     "lv_nov": 6,
@@ -67719,17 +67731,20 @@
    "old": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 14.0
+    "lv_exh": 14.0,
+    "lv_VVD": 17.0
    },
    "old2": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 14.0
+    "lv_exh": 14.0,
+    "lv_VVD": 17.0
    },
    "old3": {
     "lv_nov": 5.0,
     "lv_adv": 11.0,
-    "lv_exh": 14.0
+    "lv_exh": 14.0,
+    "lv_VVD": 17.0
    },
    "current": {
     "lv_nov": 5,
@@ -67749,17 +67764,20 @@
    "old": {
     "lv_nov": 5.0,
     "lv_adv": 12.0,
-    "lv_exh": 15.0
+    "lv_exh": 15.0,
+    "lv_VVD": 17.0
    },
    "old2": {
     "lv_nov": 5.0,
     "lv_adv": 12.0,
-    "lv_exh": 15.0
+    "lv_exh": 15.0,
+    "lv_VVD": 17.0
    },
    "old3": {
     "lv_nov": 5.0,
     "lv_adv": 12.0,
-    "lv_exh": 15.0
+    "lv_exh": 15.0,
+    "lv_VVD": 17.0
    },
    "current": {
     "lv_nov": 5,
@@ -67812,17 +67830,20 @@
    "old": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old2": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old3": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "current": {
     "lv_nov": 6,
@@ -67941,17 +67962,20 @@
    "old": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old2": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "old3": {
     "lv_nov": 6.0,
     "lv_adv": 13.0,
-    "lv_exh": 16.0
+    "lv_exh": 16.0,
+    "lv_VVD": 18.0
    },
    "current": {
     "lv_nov": 6,
